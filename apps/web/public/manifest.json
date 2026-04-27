@@ -1,0 +1,42 @@
+{
+  "name": "Zoe — Social Sanctuary",
+  "short_name": "Zoe",
+  "description": "A high-vibrancy social sanctuary with real-time messaging and constellation map",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f1a",
+  "theme_color": "#F4CB66",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["social", "communication"],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "/dashboard",
+      "description": "Go to your dashboard"
+    },
+    {
+      "name": "Messages",
+      "url": "/messages",
+      "description": "Open messages"
+    },
+    {
+      "name": "Constellation",
+      "url": "/constellation",
+      "description": "View the constellation map"
+    }
+  ]
+}
